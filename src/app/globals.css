@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg-clinical: #f6f9fb;
+  --bg-frost: #edf3f7;
+  --bg-navy: #0a192f;
+  --bg-slate-deep: #112440;
+  --surface-white: #ffffff;
+  --ink-navy: #0a192f;
+  --ink-body: #334155;
+  --ink-muted: #64748b;
+  --brand-emerald: #059669;
+  --brand-emerald-dark: #047857;
+  --brand-cyan: #0891b2;
+  --brand-blue: #1d4ed8;
+  --brand-lime: #65d46e;
+  --border-clinical: #dbe5ee;
+}
+
+@theme inline {
+  --color-background: var(--bg-clinical);
+  --color-foreground: var(--ink-navy);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), var(--font-jakarta), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-clinical);
+  color: var(--ink-navy);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-outfit), var(--font-jakarta), sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle clinical architectural grid */
+.bg-clinical-grid {
+  background-image:
+    linear-gradient(to right, rgba(10, 25, 47, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 25, 47, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Subtle dark telemetry mesh */
+.bg-navy-mesh {
+  background-image: radial-gradient(
+    rgba(101, 212, 110, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="anakyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84e864" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0a192f" />
+  <circle cx="32" cy="32" r="22" fill="none" stroke="url(#anakyGrad)" stroke-width="4" stroke-dasharray="112 28" />
+  <path d="M22 33c-3 0-5-2.5-5-5.5 0-2.6 1.7-4.8 4-5.4.6-3.2 3.4-5.6 6.8-5.6 1.7 0 3.3.6 4.5 1.7 1.2-1 2.7-1.7 4.4-1.7 3.7 0 6.8 2.9 7 6.6 2.1.8 3.6 2.8 3.6 5.2 0 3.1-2.5 5.6-5.6 5.6H34v3.6h-5v-3.6h-7z" fill="url(#anakyGrad)" />
+  <path d="M18 46c7-6 18-5 29 1-9 5-20 5-29-1z" fill="url(#anakyGrad)" />
+</svg>
